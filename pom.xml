@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <description>Bill of materials aligning the versions of the globsframework modules</description>
+    <url>https://globsframework.org</url>
+    <groupId>org.globsframework</groupId>
+    <artifactId>globs-bom</artifactId>
+    <packaging>pom</packaging>
+    <name>globs bill of materials</name>
+    <version>5.0-SNAPSHOT</version>
+
+    <developers>
+        <developer>
+            <name>Marc Guiot</name>
+            <email>marc.guiot@free.fr</email>
+        </developer>
+    </developers>
+
+    <licenses>
+        <license>
+            <name>Apache License</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+        </license>
+    </licenses>
+
+    <!--
+      One property per module, so a consumer can override a single version:
+        <properties><globs-protobuf.version>5.8-SNAPSHOT</globs-protobuf.version></properties>
+      Each one is the latest *released* version of that repo; bump it after the repo's release.
+    -->
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <globs.version>5.15.0</globs.version>
+        <saxstack.version>5.0.0</saxstack.version>
+        <globs-generate.version>5.6.0</globs-generate.version>
+        <globs-gson.version>5.4.0</globs-gson.version>
+        <globs-xml.version>5.3.0</globs-xml.version>
+        <globs-csv.version>5.1.0</globs-csv.version>
+        <globs-bin-serialisation.version>5.7.0</globs-bin-serialisation.version>
+        <globs-protobuf.version>5.7.0</globs-protobuf.version>
+        <globs-sql.version>5.3.0</globs-sql.version>
+        <globs-http.version>5.3.0</globs-http.version>
+        <globs-graphql.version>5.1.0</globs-graphql.version>
+        <globs-commandline.version>5.1.0</globs-commandline.version>
+        <globs-view.version>5.2.0</globs-view.version>
+        <globs-off-heap.version>5.11.0</globs-off-heap.version>
+        <globs-rpc-direct.version>5.4.0</globs-rpc-direct.version>
+        <globs-etcd.version>5.0.0</globs-etcd.version>
+        <globs-fix.version>5.3.0</globs-fix.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <!-- core -->
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs</artifactId>
+                <version>${globs.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-generate</artifactId>
+                <version>${globs-generate.version}</version>
+            </dependency>
+
+            <!-- serialization -->
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-gson</artifactId>
+                <version>${globs-gson.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>saxstack</artifactId>
+                <version>${saxstack.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-xml</artifactId>
+                <version>${globs-xml.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-csv</artifactId>
+                <version>${globs-csv.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-bin-serialisation</artifactId>
+                <version>${globs-bin-serialisation.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-protobuf</artifactId>
+                <version>${globs-protobuf.version}</version>
+            </dependency>
+
+            <!-- access, services -->
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-sql</artifactId>
+                <version>${globs-sql.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-http</artifactId>
+                <version>${globs-http.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-graphql</artifactId>
+                <version>${globs-graphql.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-commandline</artifactId>
+                <version>${globs-commandline.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-view</artifactId>
+                <version>${globs-view.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-off-heap</artifactId>
+                <version>${globs-off-heap.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-rpc-direct</artifactId>
+                <version>${globs-rpc-direct.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-etcd</artifactId>
+                <version>${globs-etcd.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.globsframework</groupId>
+                <artifactId>globs-fix</artifactId>
+                <version>${globs-fix.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <repositories>
+        <repository>
+            <id>github-globsframework</id>
+            <url>https://maven.pkg.github.com/globsframework/*</url>
+        </repository>
+    </repositories>
+
+    <scm>
+        <connection>scm:git:git@github.com:globsframework/globs-bom</connection>
+        <developerConnection>scm:git:git@github.com:globsframework/globs-bom</developerConnection>
+        <url>https://github.com/globsframework/globs-bom</url>
+        <tag>HEAD</tag>
+    </scm>
+
+    <profiles>
+        <profile>
+            <id>release</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.sonatype.central</groupId>
+                        <artifactId>central-publishing-maven-plugin</artifactId>
+                        <version>0.11.0</version>
+                        <extensions>true</extensions>
+                        <configuration>
+                            <publishingServerId>central</publishingServerId>
+                        </configuration>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-gpg-plugin</artifactId>
+                        <version>1.5</version>
+                        <executions>
+                            <execution>
+                                <id>sign-artifacts</id>
+                                <phase>verify</phase>
+                                <goals>
+                                    <goal>sign</goal>
+                                </goals>
+                                <configuration>
+                                    <gpgArguments>
+                                        <arg>--pinentry-mode</arg>
+                                        <arg>loopback</arg>
+                                    </gpgArguments>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+
+    <distributionManagement>
+        <repository>
+            <id>github-globsframework</id>
+            <name>GitHub Packages</name>
+            <url>https://maven.pkg.github.com/${env.GITHUB_REPOSITORY}</url>
+        </repository>
+    </distributionManagement>
+</project>
