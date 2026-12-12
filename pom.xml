@@ -30,23 +30,23 @@
     -->
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <globs.version>5.15.0</globs.version>
-        <saxstack.version>5.0.0</saxstack.version>
-        <globs-generate.version>5.6.0</globs-generate.version>
-        <globs-gson.version>5.4.0</globs-gson.version>
-        <globs-xml.version>5.3.0</globs-xml.version>
-        <globs-csv.version>5.1.0</globs-csv.version>
-        <globs-bin-serialisation.version>5.7.0</globs-bin-serialisation.version>
-        <globs-protobuf.version>5.7.0</globs-protobuf.version>
-        <globs-sql.version>5.3.0</globs-sql.version>
-        <globs-http.version>5.3.0</globs-http.version>
-        <globs-graphql.version>5.1.0</globs-graphql.version>
-        <globs-commandline.version>5.1.0</globs-commandline.version>
-        <globs-view.version>5.2.0</globs-view.version>
-        <globs-off-heap.version>5.11.0</globs-off-heap.version>
-        <globs-rpc-direct.version>5.4.0</globs-rpc-direct.version>
-        <globs-etcd.version>5.0.0</globs-etcd.version>
-        <globs-fix.version>5.3.0</globs-fix.version>
+        <globs.version>5.16.0</globs.version>
+        <saxstack.version>5.1.0</saxstack.version>
+        <globs-generate.version>5.7.0</globs-generate.version>
+        <globs-gson.version>5.5.0</globs-gson.version>
+        <globs-xml.version>5.4.0</globs-xml.version>
+        <globs-csv.version>5.2.0</globs-csv.version>
+        <globs-bin-serialisation.version>5.8.0</globs-bin-serialisation.version>
+        <globs-protobuf.version>5.8.0</globs-protobuf.version>
+        <globs-sql.version>5.4.0</globs-sql.version>
+        <globs-http.version>5.4.0</globs-http.version>
+        <globs-graphql.version>5.2.0</globs-graphql.version>
+        <globs-commandline.version>5.2.0</globs-commandline.version>
+        <globs-view.version>5.3.0</globs-view.version>
+        <globs-off-heap.version>5.12.0</globs-off-heap.version>
+        <globs-rpc-direct.version>5.5.0</globs-rpc-direct.version>
+        <globs-etcd.version>5.1.0</globs-etcd.version>
+        <globs-fix.version>5.4.0</globs-fix.version>
     </properties>
 
     <dependencyManagement>
